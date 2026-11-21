@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fbf6ee"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#1d6e71" opacity="0.05"/>
+  <circle cx="1050" cy="120" r="120" fill="#cc9551" opacity="0.15"/>
+  <circle cx="150" cy="510" r="160" fill="#288c8f" opacity="0.12"/>
+  <text x="120" y="240" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#1c2b2c">Guidance made for your child,</text>
+  <text x="120" y="320" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#1d6e71">not for every child.</text>
+  <text x="120" y="420" font-family="system-ui, sans-serif" font-size="28" fill="#55696a">WhatsApp developmental companion for parents in Kenya.</text>
+  <rect x="120" y="480" width="280" height="56" rx="28" fill="#25D366"/>
+  <text x="175" y="516" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Chat on WhatsApp</text>
+</svg>
